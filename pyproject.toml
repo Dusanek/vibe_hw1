@@ -1,0 +1,10 @@
+[project]
+name = "hw1-llm-tools"
+version = "0.1.0"
+description = "HW1 – LLM tool use: personal finance calculator"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=1.66.3",
+    "python-dotenv>=1.0.1",
+]
